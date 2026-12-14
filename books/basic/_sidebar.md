@@ -28,4 +28,4 @@
 - **附录**
   - [术语中英对照](/books/basic/appendix/glossary.md)
 
-- [下载 PDF](https://ai-crystal.github.io/Compiler-Principles/output/v1-basics.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Compilation-Principles/output/v1-basics.pdf ':ignore')

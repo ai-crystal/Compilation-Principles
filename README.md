@@ -8,7 +8,7 @@
 
 作者：Dr. Dezeming　·　2026
 
-**在线阅读**：[在线阅读站](https://ai-crystal.github.io/Compiler-Principles/)　·　**仓库**：[GitHub 仓库](https://github.com/ai-crystal/Compiler-Principles)
+**在线阅读**：[在线阅读站](https://ai-crystal.github.io/Compilation-Principles/)　·　**仓库**：[GitHub 仓库](https://github.com/ai-crystal/Compilation-Principles)
 
 ## 分册
 

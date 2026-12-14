@@ -21,4 +21,4 @@
 - **附录**
   - [术语中英对照](/books/parsing/appendix/glossary.md)
 
-- [下载 PDF](https://ai-crystal.github.io/Compiler-Principles/output/v2-parsing.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Compilation-Principles/output/v2-parsing.pdf ':ignore')
