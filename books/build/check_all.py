@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BOOKS = ROOT / "books"
-SITE = "https://ai-crystal.github.io/Compiler-Principles"
+SITE = "https://ai-crystal.github.io/Compilation-Principles"
 
 BAN = [
     "首先，", "其次，", "最后一点", "总而言之", "值得注意的是", "不难发现",
