@@ -77,19 +77,19 @@
             var route = decodeURI(location.hash.replace(/^#\/?/, '').split('?')[0]);
             if (!route || /\/$/.test(route)) { route += 'README.md'; }
             var dir = route.replace(/[^\/]*$/, '');
-            function normalize(p) {
-              var stack = dir.split('/').filter(Boolean);
+            function normalize(from, p) {
+              var stack = from.split('/').filter(Boolean);
               p.split('/').forEach(function (seg) {
                 if (seg === '..') { stack.pop(); }
                 else if (seg !== '.' && seg !== '') { stack.push(seg); }
               });
-              return '/' + stack.join('/');
+              return stack.join('/');
             }
             document.querySelectorAll('.markdown-section img').forEach(function (img) {
               var src = img.getAttribute('src') || '';
-              if (src && !/^(https?:|\/|data:)/.test(src)) {
-                img.setAttribute('src', normalize(src));
-              }
+              if (!src || /^(https?:|data:)/.test(src)) { return; }
+              var rooted = src.charAt(0) === '/';
+              img.setAttribute('src', normalize(rooted ? '' : dir, rooted ? src.slice(1) : src));
             });
             if (window.renderMathInElement) {
               window.renderMathInElement(document.querySelector('.markdown-section'), {
