@@ -1,0 +1,6 @@
+_private/
+papers/
+books/build/__pycache__/
+__pycache__/
+*.pyc
+*.tmp

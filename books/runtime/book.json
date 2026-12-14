@@ -1,0 +1,20 @@
+{
+ "title": "解释器、虚拟机与即时编译",
+ "subtitle": "边跑边译",
+ "series": "编译原理",
+ "volume": "第六册　解释器、虚拟机与即时编译",
+ "volume_no": 6,
+ "author": "Dr. Dezeming",
+ "year": "2026",
+ "pdf": "v6-runtime.pdf",
+ "accent": "#1f4e79",
+ "tagline": "不生成可执行文件，程序也能跑得很快",
+ "keywords": "解释器, 字节码, 虚拟机, 垃圾回收, JIT, WebAssembly",
+ "blurb": [
+  "不是所有程序都要提前编译。很多语言选择先翻译成字节码，运行时再解释或即时编译，这条路撑起了 Java、JavaScript、Python、Lua 和 WebAssembly。这一册讲解释器如何工作，字节码如何设计，垃圾回收如何与编译器配合，JIT 又如何判断哪些代码值得优化、什么时候退回解释执行。",
+  "读完之后，你对“为什么这个程序启动慢”“为什么预热之后变快”“为什么同样的代码在两种运行时上性能差一倍”这类问题，会有具体的答案。"
+ ],
+ "subject": "编译原理：解释器、虚拟机与即时编译",
+ "cover": "images/cover.jpg",
+ "edition": "2026 年第一版"
+}
